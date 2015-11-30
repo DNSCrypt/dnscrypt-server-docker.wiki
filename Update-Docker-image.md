@@ -21,6 +21,6 @@ Start your new container
 
     docker start dnscrypt-server
 
-If the new container startes without errors you can delete your old one
+If the new container starts without errors you can delete your old one
 
     docker rm dnscrypt-server-old

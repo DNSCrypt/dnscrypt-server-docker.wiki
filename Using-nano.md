@@ -8,4 +8,8 @@ and run the command
 
 Now you can start and use nano
 
-` nano <file>`
+`nano <file>`
+
+As well as `jed` if you are more familiar with Emacs-like bindings.
+
+`jed <file>`

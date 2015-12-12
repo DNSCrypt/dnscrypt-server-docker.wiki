@@ -19,7 +19,7 @@ To make this setting permanent edit the _.bashrc_ file in the container
 
 ```
 cd /root
-vim .bashrc
+nano .bashrc
 ```
 Insert the line
 

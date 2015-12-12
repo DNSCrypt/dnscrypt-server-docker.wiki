@@ -1,4 +1,4 @@
-If there is the need to rename your existing resolver start a Bash session in your container
+If there is the need to rename your existing resolver (provider name) start a Bash session in your container
 
 `docker exec -it <containername> bash`
 

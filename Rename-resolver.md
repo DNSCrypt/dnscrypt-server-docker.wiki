@@ -8,6 +8,6 @@ and edit the _provider_name_ file - pay attention, it's a single-line file
 
 Now restart the container or even just the _dnscrypt-wrapper_ process.
 
-If your resolver is public don't forget to adapt (columns 'Name' and 'Provider name') the [CSV](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv) and submit a [pull request](https://github.com/jedisct1/dnscrypt-proxy/pulls).
+If your resolver is public don't forget to adapt (columns 'Name' and 'Provider name') the [server list](https://github.com/DNSCrypt/dnscrypt-resolvers/blob/master/v2/public-resolvers.md) and submit a [pull request](https://github.com/DNSCrypt/dnscrypt-resolvers/pulls).
 
 
